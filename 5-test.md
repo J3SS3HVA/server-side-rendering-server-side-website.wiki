@@ -1,6 +1,10 @@
 # algemeen
 
 In deze sprint was ik zeker veel bezig geweest met de server.js sinds ik daar moeite mee heb.
+Daarom ben ik vooral samen met team genoten bezig geweest om de get routes te laten werken.
+
+Ook met styling refresh ik regelmatig mijn pagina om te kijken of alles er goed uit ziet. (inspect element word ook altijd gebruikt)
+Als laatst hou ik er ook rekening mee met de errors en lees ik wat er fout gaat. Kom ik er echt niet uit dan schakel ik hulp in.
 
 # 13 maart
 
