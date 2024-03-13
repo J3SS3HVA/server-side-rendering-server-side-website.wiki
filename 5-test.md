@@ -1,6 +1,6 @@
 # algemeen
 
-
+In deze sprint was ik zeker veel bezig geweest met de server.js sinds ik daar moeite mee heb.
 
 # 13 maart
 
