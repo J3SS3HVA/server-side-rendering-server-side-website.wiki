@@ -1,6 +1,6 @@
  Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API
 
- Je website is online gepubliceerd
+ ✅ Je website is online gepubliceerd
 
  Je hebt je proces bijgehouden in de Wiki
 
@@ -11,4 +11,3 @@
  Je toont aan dat je in de bouwfase verschillende server-side en client-side methoden en technieken hebt ingezet om het ontwerp te realiseren
 
 
-✅
