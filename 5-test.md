@@ -15,3 +15,7 @@ Zelf weet ik niet wat ik hier aan kan doen sinds dit niet mijn side bar is.
 
 Wat ik wel voor de volgende keer kan doen is alt atributen bij de images te zetten bijvoorbeeld alt"user-image"
 ![usertestsp8](https://github.com/J3SS3HVA/server-side-rendering-server-side-website/assets/144009667/73fcea0d-e760-4d35-a907-59f61407610f)
+
+# 14 maart
+
+als laatst hebben we een sprint review gedaan om te kijken wat de opdracht gever vind. die vind je [hier](https://github.com/J3SS3HVA/server-side-rendering-server-side-website/wiki/6.-sprint-review)
