@@ -2,7 +2,7 @@
 
  ✅ Je website is online gepubliceerd
 
- Je hebt je proces bijgehouden in de Wiki
+ ✅ Je hebt je proces bijgehouden in de Wiki
 
  ✅ Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren
 
