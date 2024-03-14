@@ -1,4 +1,4 @@
- Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API
+ ✅ Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API
 
  ✅ Je website is online gepubliceerd
 
